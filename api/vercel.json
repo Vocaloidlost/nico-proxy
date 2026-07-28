@@ -1,0 +1,7 @@
+{
+  "functions": {
+    "api/nico-proxy.js": {
+      "regions": ["hnd1"]
+    }
+  }
+}
